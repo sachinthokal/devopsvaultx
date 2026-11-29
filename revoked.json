@@ -1,0 +1,8 @@
+{
+  "schema": "devopsvaultx-revocation-v1",
+  "updated_at": "2026-11-29T01:06:31.433197+00:00",
+  "count": 1,
+  "revoked": {
+    "ad0fe9f8f19bc631dc8f747f80ba4685eda36742a8eb1f998bab23df179e7be1": "Revoked by DevOpsVaultX Team"
+  }
+}
